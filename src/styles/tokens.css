@@ -1,0 +1,39 @@
+/* Colores tomados de las publicaciones de la marca. Cambiar aquí cambia todo el sitio. */
+:root {
+  --crema: #ece7cb;
+  --crema-clara: #f6f3e2;
+  --arena: #d6c5a2;
+  --ocre: #9f6a27;
+  --ocre-oscuro: #7d5119;
+  --terracota: #944323;
+  --terracota-honda: #7f361a;
+  --barro: #9c5337;
+  --cafe: #6b452d;
+  --cafe-hondo: #3f2719;
+  --oliva: #746e4e;
+  --musgo: #4f3b0c;
+  --blanco: #fff;
+  --papel: #faf8f0; /* blanco cálido, para alternar secciones */
+  --linea: #e6dcc6;
+
+  --serif: 'DM Serif Display', Georgia, serif;
+  --sans: 'Outfit Variable', 'Avenir Next', Avenir, system-ui, sans-serif;
+  --mano: 'Beth Ellen', 'Segoe Script', cursive;
+
+  --t-xs: 0.875rem;
+  --t-base: 1.0625rem;
+  --t-lg: 1.25rem;
+  --t-h3: 1.5rem;
+  --t-h2: clamp(2rem, 1.5rem + 2.2vw, 3.125rem);
+  --t-h1: clamp(2.75rem, 1.7rem + 4.6vw, 5.5rem);
+
+  --gutter: max(20px, 5vw);
+  --ancho: 1240px;
+  --seccion: clamp(64px, 9vw, 128px);
+  --manzana: clamp(18px, 2.4vw, 30px); /* esquina de los bloques del mapa */
+
+  --cabecera: 68px;
+  --hogaza: url('../assets/loaf.svg');
+  --salida: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (min-width: 900px) { :root { --cabecera: 80px; } }

@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T20:49:09.085Z",
+  "hero": {
+    "title": "Hecho con tradición familiar",
+    "text": "Panadería artesanal nacida en Puriscal, creciendo ahora en Escazú.",
+    "signature": "Una familia, muchas manos, un mismo sabor.",
+    "photo": {
+      "src": "/images/stock/hero.webp",
+      "alt": "Una mano espolvorea harina sobre baguettes listas para hornear"
+    }
+  },
+  "story": {
+    "heading": "Mi mamá",
+    "text": "Detrás de cada receta, de cada relleno, de cada detalle y de esa forma tan cálida de recibir a quienes nos visitan, está su corazón.\n\nHoy tenemos el privilegio de continuar ese legado.",
+    "closing": "Hecho con tradición familiar",
+    "photo": {
+      "src": "/images/salon.webp",
+      "alt": "Dos clientas de espaldas en el salón, junto a una ventana y lámparas tejidas"
+    }
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/losdelpancr/",
+    "facebook": "https://www.facebook.com/losdelpancr/",
+    "tiktok": ""
+  },
+  "orders": {
+    "note": "Los pedidos deben realizarse con tres días de anticipación. En casos de un lapso menor, debe consultarse la disponibilidad."
+  },
+  "categories": [
+    {"id":"reposteria","name":"Repostería"},
+    {"id":"trenzas","name":"Trenzas rellenas"},
+    {"id":"baguettes","name":"Baguette y manitas"},
+    {"id":"paqueteria","name":"Paquetería"},
+    {"id":"postres","name":"Postres"},
+    {"id":"churros","name":"Churros y berlines"},
+    {"id":"otros","name":"Otros"},
+    {"id":"bocadillos","name":"Bocadillos"},
+    {"id":"panes","name":"Panes"},
+    {"id":"cafe","name":"Café"}
+  ],
+  "products": [
+    {"id":"costilla-de-guayaba","name":"Costilla de guayaba","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"panuelos-dulce-de-leche","name":"Pañuelos dulce de leche","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"cachos-rellenos","name":"Cachos rellenos","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-manzana-canela","name":"Strudel manzana canela","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"/images/stock/p-strudel.webp","featured":true,"visible":true},
+    {"id":"strudel-dulce-de-leche","name":"Strudel dulce de leche","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-crema-pastelera","name":"Strudel crema pastelera","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-queso-crema-y-guayaba","name":"Strudel queso crema y guayaba","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"prusiano","name":"Prusiano","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"rollo-de-canela-con-nueces","name":"Rollo de canela con nueces","description":"","price":800,"categoryId":"reposteria","kind":"dulce","image":"/images/stock/p-rollo-nueces.webp","featured":true,"visible":true},
+    {"id":"rollo-de-canela-glaseado","name":"Rollo de canela glaseado","description":"","price":1000,"categoryId":"reposteria","kind":"dulce","image":"/images/stock/p-rollo-glaseado.webp","featured":true,"visible":true},
+    {"id":"palo-verde","name":"Palo verde","description":"hongos, espinaca y queso crema","price":800,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-palmito","name":"Strudel de palmito","description":"","price":800,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"lazo-de-queso-y-jamon","name":"Lazo de queso y jamón","description":"","price":800,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"volcan","name":"Volcán","description":"jamón, queso amarillo, blanco, natilla","price":800,"categoryId":"reposteria","kind":"salado","image":"/images/salados.webp","featured":true,"visible":true},
+    {"id":"burritos","name":"Burritos","description":"","price":1000,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"mananitas","name":"Mañanitas","description":"pinto con carne mechada","price":1000,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"panuelos-de-pollo","name":"Pañuelos de pollo","description":"","price":850,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"enchilada","name":"Enchilada","description":"papa con pollo","price":850,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"costilla-de-queso","name":"Costilla de queso","description":"","price":600,"categoryId":"reposteria","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"dulce-de-leche-con-queso-crema","name":"Dulce de leche con queso crema","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"dulce-de-leche-con-fresa","name":"Dulce de leche con fresa","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"dulce-de-leche-con-higos","name":"Dulce de leche con higos","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"dulce-de-leche-con-mani","name":"Dulce de leche con maní","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"dulce-de-leche-con-coco-y-leche-condensada","name":"Dulce de leche con coco y leche condensada","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queso-crema-azucar-y-queso-ahumado","name":"Queso crema, azúcar y queso ahumado","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queso-crema-y-pina","name":"Queso crema y piña","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queso-crema-y-guayaba","name":"Queso crema y guayaba","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"crema-pastelera-y-frutas","name":"Crema pastelera y frutas","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"manzana-canela","name":"Manzana canela","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"/images/trenzas.webp","featured":true,"visible":true},
+    {"id":"corona-dulce-de-leche-con-mani","name":"Corona dulce de leche con maní","description":"","price":1500,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"croissant-de-almendras","name":"Croissant de almendras","description":"","price":1800,"categoryId":"trenzas","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"corona-tres-quesos","name":"Corona tres quesos","description":"","price":1700,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"jamon-y-queso","name":"Jamón y queso","description":"","price":1500,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"tres-quesos","name":"Tres quesos","description":"","price":1500,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"queso-crema-con-especias-y-jamonada","name":"Queso crema con especias y jamonada","description":"","price":1500,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"croissant-de-especias-y-jamonada","name":"Croissant de especias y jamonada","description":"","price":1000,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"croissant-de-jamon-y-queso","name":"Croissant de jamón y queso","description":"","price":800,"categoryId":"trenzas","kind":"salado","image":"/images/stock/p-croissant.webp","featured":true,"visible":true},
+    {"id":"croissant-de-tres-quesos","name":"Croissant de tres quesos","description":"","price":800,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"croissant-pizzero","name":"Croissant pizzero","description":"","price":1000,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"pupusas","name":"Pupusas","description":"","price":1000,"categoryId":"trenzas","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"baguette-con-queso-y-ajonjoli","name":"Baguette con queso y ajonjolí","description":"","price":700,"categoryId":"baguettes","kind":"pan","image":"","featured":false,"visible":true},
+    {"id":"baguette-simple","name":"Baguette simple","description":"","price":600,"categoryId":"baguettes","kind":"pan","image":"/images/stock/p-baguette.webp","featured":true,"visible":true},
+    {"id":"manitas-alinadas","name":"Manitas aliñadas","description":"","price":850,"categoryId":"baguettes","kind":"pan","image":"","featured":false,"visible":true},
+    {"id":"palitos-de-quesos","name":"Palitos de quesos","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"galletas-coco","name":"Galletas coco","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"galleta-guayaba","name":"Galleta guayaba","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"galleta-de-mantequilla","name":"Galleta de mantequilla","description":"","price":1200,"categoryId":"paqueteria","kind":"dulce","image":"/images/stock/p-galleta.webp","featured":true,"visible":true},
+    {"id":"empanaditas-de-dulce-de-leche","name":"Empanaditas de dulce de leche","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"empanaditas-de-jalea-de-pina","name":"Empanaditas de jalea de piña","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"empanaditas-de-guayaba","name":"Empanaditas de guayaba","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"borracho","name":"Borracho","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"caseritos","name":"Caseritos","description":"","price":1200,"categoryId":"paqueteria","kind":"","image":"","featured":false,"visible":true},
+    {"id":"brownie","name":"Brownie","description":"","price":1000,"categoryId":"postres","kind":"dulce","image":"/images/stock/p-brownie.webp","featured":true,"visible":true},
+    {"id":"tamal-de-yuca","name":"Tamal de yuca","description":"","price":800,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"tamal-de-maicena","name":"Tamal de maicena","description":"","price":800,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"budin","name":"Budín","description":"","price":500,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"tres-leches","name":"Tres leches","description":"","price":1200,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queque-de-chocolate-porcion","name":"Queque de chocolate porción","description":"","price":1000,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queque-seco","name":"Queque seco","description":"","price":2000,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"queque-de-zanahoria","name":"Queque de zanahoria","description":"","price":1500,"categoryId":"postres","kind":"dulce","image":"/images/stock/p-zanahoria.webp","featured":true,"visible":true},
+    {"id":"queque-de-banana","name":"Queque de banana","description":"","price":1000,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"piramide-chispas-o-mani","name":"Pirámide chispas o maní","description":"","price":1000,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"piramide-nueces-o-almendras","name":"Pirámide nueces o almendras","description":"","price":1200,"categoryId":"postres","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"churros-rellenos","name":"Churros rellenos","description":"","price":800,"categoryId":"churros","kind":"dulce","image":"/images/stock/p-churros.webp","featured":true,"visible":true},
+    {"id":"berlin","name":"Berlín","description":"","price":800,"categoryId":"churros","kind":"dulce","image":"/images/stock/p-berlin.webp","featured":true,"visible":true},
+    {"id":"donas","name":"Donas","description":"","price":800,"categoryId":"churros","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"quesadilla","name":"Quesadilla","description":"","price":600,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"bizcocho","name":"Bizcocho","description":"azúcar y queso ahumado","price":350,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"alfajor","name":"Alfajor","description":"","price":500,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"galleta-de-avena","name":"Galleta de avena","description":"","price":500,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"gato","name":"Gato","description":"","price":500,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"oreja","name":"Oreja","description":"","price":800,"categoryId":"otros","kind":"dulce","image":"/images/stock/p-oreja.webp","featured":true,"visible":true},
+    {"id":"sandwich","name":"Sandwich","description":"jamón y queso amarillo","price":1000,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"quesitos-natilleros","name":"Quesitos natilleros","description":"","price":800,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"empanadas-de-pollo","name":"Empanadas de pollo","description":"","price":500,"categoryId":"otros","kind":"salado","image":"/images/stock/p-empanada.webp","featured":true,"visible":true},
+    {"id":"empanadita-caprese","name":"Empanadita caprese","description":"","price":500,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"empanada-de-maracuya","name":"Empanada de maracuyá","description":"","price":400,"categoryId":"otros","kind":"","image":"","featured":false,"visible":true},
+    {"id":"panuelo-de-dulce-de-leche","name":"Pañuelo de dulce de leche","description":"","price":200,"categoryId":"bocadillos","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-manzana-canela","name":"Strudel de manzana canela","description":"","price":250,"categoryId":"bocadillos","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-jalea-artesanal-de-pina","name":"Strudel de jalea artesanal de piña","description":"","price":250,"categoryId":"bocadillos","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-jalea-artesanal-de-guayaba","name":"Strudel de jalea artesanal de guayaba","description":"","price":200,"categoryId":"bocadillos","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"panuelo-de-crema-pastelera","name":"Pañuelo de crema pastelera","description":"","price":200,"categoryId":"bocadillos","kind":"dulce","image":"","featured":false,"visible":true},
+    {"id":"enchiladas-de-pollo-con-papa","name":"Enchiladas de pollo con papa","description":"con y sin chile","price":250,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"bocadillo-de-carne-mechada","name":"Bocadillo de carne mechada","description":"","price":250,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"panuelito-de-pollo","name":"Pañuelito de pollo","description":"","price":250,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"panuelito-de-jamon-y-queso","name":"Pañuelito de jamón y queso","description":"","price":200,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-queso-blanco","name":"Strudel de queso blanco","description":"","price":200,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"strudel-de-queso-crema","name":"Strudel de queso crema","description":"","price":200,"categoryId":"bocadillos","kind":"salado","image":"","featured":false,"visible":true},
+    {"id":"hogaza","name":"Hogaza artesanal","description":"De corteza tostada y crujiente.","price":null,"categoryId":"panes","image":"/images/hogaza.webp","featured":true,"visible":true,"kind":"pan"},
+    {"id":"pan-semillas","name":"Pan de semillas","description":"Cubierto de semillas por todos lados.","price":null,"categoryId":"panes","image":"/images/pan-semillas.webp","featured":true,"visible":true,"kind":"pan"},
+    {"id":"pan-molde","name":"Pan de molde","description":"Horneado en molde y enharinado a mano.","price":null,"categoryId":"panes","image":"/images/pan-molde.webp","featured":true,"visible":true,"kind":"pan"},
+    {"id":"pan-rustico","name":"Pan rústico","description":"Piezas de corteza oscura, directo de la rejilla.","price":null,"categoryId":"panes","image":"/images/integrales.webp","featured":true,"visible":true,"kind":"pan"},
+    {"id":"cafe","name":"Café con leche","description":"Para acompañar lo que salga del horno.","price":null,"categoryId":"cafe","image":"/images/cafe.webp","featured":true,"visible":true,"kind":"cafe"},
+    {"id":"queque-navideno","name":"Queque navideño","description":"Nueces de nogal, higos, fruta y pasas confitadas con almendras.","price":5500,"categoryId":"postres","image":"/images/queque-navideno.webp","featured":true,"visible":true,"kind":"dulce"}
+  ],
+  "galleryTags": [
+    "Pan",
+    "Dulce",
+    "Cocina",
+    "El local"
+  ],
+  "gallery": [
+    {"id":"g1","type":"photo","src":"/images/stock/g-glaseado.webp","caption":"Rollos de canela, con su glaseado","tag":"Dulce","size":"tall","visible":true},
+    {"id":"g2","type":"photo","src":"/images/stock/g-croissants.webp","caption":"Croissants recién horneados","tag":"Pan","size":"wide","visible":true},
+    {"id":"g3","type":"photo","src":"/images/stock/g-canasta.webp","caption":"Pan para llevar","tag":"Pan","size":"normal","visible":true},
+    {"id":"g4","type":"photo","src":"/images/stock/g-trenza.webp","caption":"Trenza dorada","tag":"Pan","size":"tall","visible":true},
+    {"id":"g5","type":"photo","src":"/images/stock/g-masa.webp","caption":"La masa, lista para reposar","tag":"Cocina","size":"wide","visible":true},
+    {"id":"g6","type":"photo","src":"/images/stock/g-ventana.webp","caption":"Un rollo de canela junto a la ventana","tag":"Dulce","size":"tall","visible":true},
+    {"id":"g7","type":"photo","src":"/images/stock/g-cafe.webp","caption":"Strudel y café","tag":"Dulce","size":"wide","visible":true},
+    {"id":"g8","type":"photo","src":"/images/stock/g-trenzas.webp","caption":"Trenzas al salir del horno","tag":"Pan","size":"pano","visible":true},
+    {"id":"g9","type":"photo","src":"/images/stock/g-amasar.webp","caption":"Amasar a mano","tag":"Cocina","size":"wide","visible":true},
+    {"id":"g10","type":"photo","src":"/images/stock/g-berlines.webp","caption":"Berlines con azúcar","tag":"Dulce","size":"wide","visible":true},
+    {"id":"g11","type":"photo","src":"/images/vitrina.webp","caption":"La vitrina","tag":"El local","size":"normal","visible":true},
+    {"id":"g12","type":"photo","src":"/images/horno.webp","caption":"Panes en las rejillas del horno","tag":"Pan","size":"normal","visible":true},
+    {"id":"g13","type":"photo","src":"/images/local-escazu.webp","caption":"Bajo las lámparas tejidas","tag":"El local","size":"normal","visible":true},
+    {"id":"g14","type":"photo","src":"/images/cafe.webp","caption":"Café junto a la vitrina","tag":"El local","size":"normal","visible":true},
+    {"id":"g15","type":"photo","src":"/images/integrales.webp","caption":"Pan rústico en rejilla","tag":"Pan","size":"normal","visible":true},
+    {"id":"g16","type":"photo","src":"/images/mostrador.webp","caption":"Una mañana en el mostrador","tag":"El local","size":"normal","visible":true},
+    {"id":"g17","type":"photo","src":"/images/pan-semillas.webp","caption":"Pan de semillas","tag":"Pan","size":"normal","visible":true},
+    {"id":"g18","type":"photo","src":"/images/queque-navideno.webp","caption":"Queque navideño","tag":"Dulce","size":"normal","visible":true}
+  ],
+  "locations": [
+    {
+      "id": "puriscal",
+      "name": "Puriscal",
+      "address": "Diagonal al BN de Santiago de Puriscal, frente al Liceo de Puriscal.",
+      "mapsQuery": "Los del Pan, Santiago de Puriscal, Costa Rica",
+      "coords": "",
+      "hours": [
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        }
+      ],
+      "exceptions": [
+        {
+          "id": "fin-2026-p",
+          "from": "2026-12-25",
+          "to": "2027-01-02",
+          "hours": null,
+          "reason": "fin de año"
+        }
+      ],
+      "whatsapp": "8634 9607"
+    },
+    {
+      "id": "escazu",
+      "name": "Escazú",
+      "address": "100 m norte del AyA de Escazú.",
+      "mapsQuery": "WVC5+C9F, Escazú, Costa Rica",
+      "coords": "9.92106,-84.14158",
+      "hours": [
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "open": "06:00",
+          "close": "21:00"
+        }
+      ],
+      "exceptions": [
+        {
+          "id": "fin-2026-e",
+          "from": "2026-12-25",
+          "to": "2027-01-04",
+          "hours": null,
+          "reason": "fin de año"
+        }
+      ],
+      "whatsapp": "6444 7676"
+    }
+  ],
+  "reviews": []
+}

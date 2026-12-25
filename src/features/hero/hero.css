@@ -1,0 +1,13 @@
+/* La foto pasa por debajo del encabezado, y la sección siguiente se monta sobre ella. */
+.hero { --monta: 28px; position: relative; isolation: isolate; display: grid; grid-template-rows: 1fr auto; min-height: min(100svh, 860px); margin-top: calc(-1 * var(--cabecera)); padding-block: var(--cabecera) var(--monta); background: var(--cafe-hondo); color: var(--blanco); }
+.hero-photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; animation: asentar 1.8s var(--salida) both; }
+.hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(35 20 11 / .62), rgb(35 20 11 / .5) 45%, rgb(35 20 11 / .74)); }
+.hero-text { display: grid; align-content: center; justify-items: center; gap: 20px; text-align: center; padding-block: 40px; }
+.hero-text h1 { max-width: 12em; }
+.hero-text p { font-size: var(--t-lg); line-height: 1.5; max-width: 36ch; text-wrap: balance; }
+.hero-text .hero-signature { max-width: none; font-size: clamp(1.125rem, 1rem + .6vw, 1.5rem); line-height: 1.7; }
+.hero-text .btn-row { justify-content: center; margin-top: 8px; }
+@keyframes asentar { from { scale: 1.06; } }
+
+.hero .status-list { padding-block: 0 18px; }
+@media (min-width: 900px) { .hero { --monta: 96px; } .hero-text { gap: 24px; } }
