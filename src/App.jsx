@@ -1,7 +1,6 @@
 import { lazy, Suspense } from 'react'
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
 import { SiteLayout } from './layout/SiteLayout.jsx'
-import { GalleryPage } from './pages/GalleryPage.jsx'
 import { HomePage } from './pages/HomePage.jsx'
 import { MenuPage } from './pages/MenuPage.jsx'
 import { NotFoundPage } from './pages/NotFoundPage.jsx'
@@ -16,7 +15,7 @@ export default function App() {
       <Route element={<SiteLayout />}>
         <Route index element={<HomePage />} />
         <Route path="menu" element={<MenuPage />} />
-        <Route path="galeria" element={<GalleryPage />} />
+        <Route path="galeria" element={<Navigate to="/#galeria" replace />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>

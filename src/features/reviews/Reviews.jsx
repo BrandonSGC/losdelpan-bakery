@@ -60,7 +60,7 @@ function ReviewForm() {
         <h3>Falta un paso, {sent.name}</h3>
         <p>Envíanos tu opinión por mensaje. La leemos y la publicamos aquí.</p>
         <blockquote>{sent.text}</blockquote>
-        <ContactLink locationId={sent.locationId} message={`Opinión para la página (${sent.rating} de 5 panes)\nNombre: ${sent.name}${place ? `\nSede: ${place}` : ''}\n\n${sent.text}`} />
+        <ContactLink message={`Opinión para la página (${sent.rating} de 5 panes)\nNombre: ${sent.name}${place ? `\nSede: ${place}` : ''}\n\n${sent.text}`} />
         <button type="button" className="btn btn-linea" onClick={() => { setSent(null); setForm(sent) }}>Editar mi opinión</button>
       </div>
     )

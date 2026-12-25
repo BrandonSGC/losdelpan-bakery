@@ -1,18 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { Icon } from '../components/Icon.jsx'
 import { Logo } from '../components/Logo.jsx'
 
+/** Todas se deslizan dentro de la portada. A la página del menú se llega con "Ver el menú completo". */
 export const NAV = [
-  { to: '/menu', label: 'Menú' },
   { to: '/#historia', label: 'Nuestra historia' },
-  { to: '/#ubicaciones', label: 'Ubicaciones' },
+  { to: '/#menu', label: 'Menú' },
+  { to: '/#galeria', label: 'Galería' },
+  { to: '/#contacto', label: 'Contacto' },
   { to: '/#opiniones', label: 'Opiniones' },
-  { to: '/galeria', label: 'Galería' },
 ]
-
-const Item = ({ to, label, ...rest }) =>
-  to.includes('#') ? <Link to={to} {...rest}>{label}</Link> : <NavLink to={to} {...rest}>{label}</NavLink>
 
 /** Sobre la foto de la portada el encabezado es transparente; al bajar se vuelve blanco. */
 function useOverPhoto(pathname) {
@@ -37,7 +35,7 @@ export function Header() {
       <div className="wrap header-row">
         <Link to="/" className="header-logo" aria-label="losdelpan, inicio"><Logo variant="inline" /></Link>
         <nav className="header-nav" aria-label="Principal">
-          {NAV.map((item) => <Item key={item.to} {...item} />)}
+          {NAV.map(({ to, label }) => <Link key={to} to={to}>{label}</Link>)}
         </nav>
         <button type="button" className="header-toggle" aria-label="Abrir navegación" onClick={() => panel.current.showModal()}>
           <Icon name="nav" />
@@ -51,7 +49,7 @@ export function Header() {
           </button>
         </div>
         <nav className="wrap nav-panel-links" aria-label="Navegación">
-          {NAV.map((item) => <Item key={item.to} {...item} />)}
+          {NAV.map(({ to, label }) => <Link key={to} to={to}>{label}</Link>)}
         </nav>
       </dialog>
     </header>

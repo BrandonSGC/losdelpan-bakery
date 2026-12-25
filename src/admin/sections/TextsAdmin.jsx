@@ -1,3 +1,4 @@
+import { whatsappUrl } from '../../content/links.js'
 import { useContent } from '../../state/content-context.js'
 import { Field, PhotoField } from '../fields.jsx'
 
@@ -22,11 +23,11 @@ export function TextsAdmin() {
         <Field label="Título" value={story.heading} onChange={set('story', 'heading')} maxLength={40} />
         <Field label="Texto" as="textarea" rows={7} value={story.text} onChange={set('story', 'text')} hint="Deja una línea en blanco para separar párrafos." />
         <Field label="Frase del pie de página" value={story.closing} onChange={set('story', 'closing')} maxLength={50} />
-        <PhotoField src={story.photo.src} onChange={(src) => update((c) => { c.story.photo.src = src })} />
-        <Field label="Qué se ve en la foto" value={story.photo.alt} onChange={(alt) => update((c) => { c.story.photo.alt = alt })} />
       </section>
       <section className="panel">
-        <h2>Redes</h2>
+        <h2>WhatsApp y redes</h2>
+        <Field label="WhatsApp" value={social.whatsapp} onChange={set('social', 'whatsapp')} hint="Número o enlace. Aquí llegan los encargos, las consultas y las opiniones. Vacío, van a Instagram." />
+        {social.whatsapp && !whatsappUrl(social.whatsapp) && <p className="error">Ese número está incompleto: deben ser al menos 8 dígitos.</p>}
         {[['instagram', 'Instagram'], ['facebook', 'Facebook'], ['tiktok', 'TikTok']].map(([key, label]) => (
           <Field key={key} label={label} type="url" placeholder="https://" value={social[key]} onChange={set('social', key)} />
         ))}

@@ -4,13 +4,13 @@ import { useContent } from '../state/content-context.js'
 import { Icon } from './Icon.jsx'
 
 /**
- * Manda un mensaje a la panadería. Abre el WhatsApp de la sede con el texto listo, o el de la
- * primera sede que tenga número. Si ninguna tiene, copia el texto y abre el chat de Instagram.
+ * Manda un mensaje a la panadería. Con WhatsApp configurado lo abre con el texto listo;
+ * si no, copia el texto y abre el chat de Instagram.
  */
-export function ContactLink({ message, locationId, className = 'btn btn-cafe', label, onSent }) {
-  const { social, locations } = useContent().content
+export function ContactLink({ message, className = 'btn btn-cafe', label, onSent }) {
+  const { social } = useContent().content
   const [copied, setCopied] = useState(false)
-  const whatsapp = whatsappUrl((locations.find((l) => l.id === locationId && whatsappUrl(l.whatsapp)) ?? locations.find((l) => whatsappUrl(l.whatsapp)))?.whatsapp, message)
+  const whatsapp = whatsappUrl(social.whatsapp, message)
   const href = whatsapp || instagramChatUrl(social.instagram)
   if (!href) return null
 

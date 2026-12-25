@@ -37,7 +37,7 @@ export function MenuAdmin() {
   return (
     <>
       <h1>Menú</h1>
-      <p>Cada sección es una pestaña de la lista de precios. Los productos con foto pueden salir además en la vitrina de fotos.</p>
+      <p>Cada sección es una pestaña de la página del menú. Los productos con foto pueden salir además en la portada.</p>
       {categories.map((category, ci) => {
         const items = products.filter((p) => p.categoryId === category.id)
         return (
@@ -56,7 +56,7 @@ export function MenuAdmin() {
                 <li key={p.id} className={p.visible ? '' : 'is-hidden'}>
                   <button type="button" className="item-main" onClick={() => setEditing(p.id)}>
                     <span className="item-thumb hogaza">{p.image ? <img src={p.image} alt="" /> : <Icon name="photo" />}</span>
-                    <span><strong>{p.name || 'Sin nombre'}</strong><small>{[p.price != null ? formatPrice(p.price) : 'Sin precio', p.featured && p.image && 'En la vitrina', isSamplePhoto(p.image) && 'Foto de muestra', !p.visible && 'Oculto'].filter(Boolean).join(', ')}</small></span>
+                    <span><strong>{p.name || 'Sin nombre'}</strong><small>{[p.price != null ? formatPrice(p.price) : 'Sin precio', p.featured && p.image && 'En la portada', isSamplePhoto(p.image) && 'Foto de muestra', !p.visible && 'Oculto'].filter(Boolean).join(', ')}</small></span>
                   </button>
                   <IconButton icon="up" label={`Subir ${p.name}`} disabled={i === 0} onClick={() => shift(p.id, -1)} />
                   <IconButton icon="down" label={`Bajar ${p.name}`} disabled={i === items.length - 1} onClick={() => shift(p.id, 1)} />
@@ -71,7 +71,7 @@ export function MenuAdmin() {
 
       <section className="panel">
         <h2>Encargos</h2>
-        <Field label="Condiciones" as="textarea" rows={3} value={orders.note} onChange={(v) => update((c) => { c.orders.note = v })} maxLength={240} hint="Sale debajo de la lista de precios, junto al WhatsApp de cada sede." />
+        <Field label="Condiciones" as="textarea" rows={3} value={orders.note} onChange={(v) => update((c) => { c.orders.note = v })} maxLength={240} hint="Sale al final de la página del menú, junto al botón de WhatsApp." />
       </section>
 
       {product && (
@@ -79,8 +79,8 @@ export function MenuAdmin() {
           <PhotoField src={product.image} onChange={set(product.id, 'image')} />
           <Field label="Nombre" value={product.name} onChange={set(product.id, 'name')} maxLength={80} />
           <Field label="Descripción" as="textarea" rows={3} value={product.description} onChange={set(product.id, 'description')} maxLength={240} />
-          <Field label="Precio en colones" inputMode="numeric" hint="Sin precio, sale en la vitrina de fotos pero no en la lista de precios." value={product.price ?? ''} onChange={(v) => { const digits = v.replace(/\D/g, '').slice(0, 7); set(product.id, 'price')(digits ? Number(digits) : null) }} />
-          <Field label="Tipo" as="select" value={product.kind} onChange={set(product.id, 'kind')} hint="Es el filtro de la vitrina. También separa dulce y salado en la lista, cuando toda la sección tiene tipo.">
+          <Field label="Precio en colones" inputMode="numeric" hint="Si lo dejas vacío, el menú dice: Consultar." value={product.price ?? ''} onChange={(v) => { const digits = v.replace(/\D/g, '').slice(0, 7); set(product.id, 'price')(digits ? Number(digits) : null) }} />
+          <Field label="Tipo" as="select" value={product.kind} onChange={set(product.id, 'kind')} hint="Es el filtro de las fotos de la portada. También separa dulce y salado en la lista, cuando toda la sección tiene tipo.">
             <option value="">Sin tipo</option>
             {KINDS.map((k) => <option key={k.id} value={k.id}>{k.name}</option>)}
           </Field>
@@ -89,7 +89,7 @@ export function MenuAdmin() {
           </Field>
           <div className="toggles">
             <Toggle label="Visible en el sitio" checked={product.visible} onChange={set(product.id, 'visible')} />
-            <Toggle label="Mostrar en la vitrina de fotos" checked={product.featured} onChange={set(product.id, 'featured')} />
+            <Toggle label="Mostrar en las fotos de la portada" checked={product.featured} onChange={set(product.id, 'featured')} />
           </div>
           <button type="button" className="link-danger" onClick={() => { setEditing(null); remove(`Se borró ${product.name || 'el producto'}`, (c) => { c.products = c.products.filter((p) => p.id !== product.id) }) }}><Icon name="trash" />Borrar producto</button>
         </Editor>

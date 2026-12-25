@@ -1,5 +1,5 @@
 import { Icon } from '../../components/Icon.jsx'
-import { mapsUrl, whatsappUrl } from '../../content/links.js'
+import { mapsUrl } from '../../content/links.js'
 import { emptyLocation, newId } from '../../content/model.js'
 import { DAY_NAMES, WEEK_ORDER, costaRicaNow, getStatus } from '../../content/schedule.js'
 import { useContent } from '../../state/content-context.js'
@@ -68,9 +68,8 @@ export function LocationsAdmin() {
             <button type="button" className="btn btn-linea" onClick={() => edit((x) => { const { date } = costaRicaNow(); x.exceptions.push({ id: newId(), from: date, to: date, hours: null, reason: '' }) })}><Icon name="plus" />Agregar cambio</button>
 
             <h3>Contacto y cómo llegar</h3>
-            {l.whatsapp && !whatsappUrl(l.whatsapp) && <p className="error">Ese WhatsApp está incompleto: deben ser al menos 8 dígitos.</p>}
             <div className="two">
-              <Field label="WhatsApp de la sede" type="tel" value={l.whatsapp} onChange={(v) => edit((x) => { x.whatsapp = v })} hint="Aquí llegan los encargos y las opiniones de esta sede." />
+              <Field label="Teléfono" type="tel" value={l.phone} onChange={(v) => edit((x) => { x.phone = v })} hint="Se muestra en el sitio, y al tocarlo abre WhatsApp con este número. El de los botones se cambia en Textos y portada." />
               <Field label="Nombre de la sede" value={l.name} onChange={(v) => edit((x) => { x.name = v })} maxLength={40} />
               <Field label="Dirección" value={l.address} onChange={(v) => edit((x) => { x.address = v })} />
               <Field label="Búsqueda en Google Maps" value={l.mapsQuery} onChange={(v) => edit((x) => { x.mapsQuery = v })} hint="El nombre del lugar o su código, tal como aparece en Google Maps." />

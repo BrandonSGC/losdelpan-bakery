@@ -10,7 +10,7 @@
  *   color?: string, tag: string, size: 'normal'|'wide'|'tall'|'large'|'pano', visible: boolean}} GalleryItem
  * @typedef {{id: string, from: string, to: string, hours: DayHours, reason: string}} ScheduleException
  * @typedef {{id: string, name: string, address: string, mapsQuery: string, coords: string,
- *   whatsapp: string, hours: DayHours[], exceptions: ScheduleException[]}} Location  hours[0] = domingo.
+ *   phone: string, hours: DayHours[], exceptions: ScheduleException[]}} Location  hours[0] = domingo.
  * @typedef {{id: string, name: string, text: string, rating: number, locationId: string, date: string}} Review
  */
 
@@ -31,8 +31,8 @@ const DEFAULTS = {
   version: 1,
   updatedAt: '',
   hero: { title: '', text: '', signature: '', photo: { src: '', alt: '' } },
-  story: { heading: '', text: '', closing: '', photo: { src: '', alt: '' } },
-  social: { instagram: '', facebook: '', tiktok: '' },
+  story: { heading: '', text: '', closing: '' },
+  social: { instagram: '', facebook: '', tiktok: '', whatsapp: '' },
   orders: { note: '' },
   categories: [],
   products: [],
@@ -50,7 +50,7 @@ export function normalizeContent(raw) {
     if (Array.isArray(DEFAULTS[key]) && !Array.isArray(merged[key])) merged[key] = []
   }
   merged.products = merged.products.map((p) => ({ kind: '', ...p }))
-  merged.locations = merged.locations.map((l) => ({ whatsapp: '', ...l }))
+  merged.locations = merged.locations.map((l) => ({ phone: '', ...l }))
   return merged
 }
 
@@ -59,6 +59,6 @@ export const emptyProduct = (categoryId) => ({
 })
 
 export const emptyLocation = () => ({
-  id: newId(), name: 'Nueva sede', address: '', mapsQuery: '', coords: '', whatsapp: '',
+  id: newId(), name: 'Nueva sede', address: '', mapsQuery: '', coords: '', phone: '',
   hours: Array.from({ length: 7 }, () => ({ open: '06:00', close: '21:00' })), exceptions: [],
 })

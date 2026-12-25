@@ -8,14 +8,17 @@ export function mixByKind(products) {
   return mixed
 }
 
-/** Secciones de la lista de precios. Solo entra lo que tiene precio, igual que en el menú impreso. */
-export function priceSections(categories, products) {
+/** Secciones de la página del menú: cada una con su lista y las fotos de esos mismos productos. */
+export function menuSections(categories, products) {
   return categories
-    .map((c) => ({ ...c, columns: splitByKind(products.filter((p) => p.visible && p.price != null && p.categoryId === c.id)) }))
+    .map((c) => {
+      const items = products.filter((p) => p.visible && p.categoryId === c.id)
+      return { ...c, columns: splitByKind(items), photos: items.filter((p) => p.image) }
+    })
     .filter((c) => c.columns.length)
 }
 
-/** Si todos los productos dicen si son dulces o salados, van en columnas aparte; si no, en una sola lista. */
+/** Si todos los productos dicen si son dulces o salados, van en grupos aparte; si no, en una sola lista. */
 function splitByKind(items) {
   if (!items.length) return []
   const kinds = KINDS.filter((k) => items.some((p) => p.kind === k.id))

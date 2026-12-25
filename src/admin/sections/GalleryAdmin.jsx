@@ -108,7 +108,7 @@ function TagsEditor({ tags }) {
   return (
     <section className="panel">
       <h2>Etiquetas</h2>
-      <p>Son los filtros de la página de galería.</p>
+      <p>Son los filtros de la galería.</p>
       <ul className="chips">
         {tags.map((t) => (
           <li key={t}>{t}<IconButton icon="close" label={`Borrar etiqueta ${t}`} onClick={() => remove(`Se borró la etiqueta ${t}`, (c) => { c.galleryTags = c.galleryTags.filter((x) => x !== t); c.gallery.forEach((g) => { if (g.tag === t) g.tag = '' }) })} /></li>

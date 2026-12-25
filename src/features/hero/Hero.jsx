@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { SocialLinks } from '../../components/SocialLinks.jsx'
 import { useContent } from '../../state/content-context.js'
 import { StatusStrip } from '../locations/StatusStrip.jsx'
 import './hero.css'
@@ -15,8 +16,9 @@ export function Hero() {
         {hero.signature && <p className="mano hero-signature">{hero.signature}</p>}
         <div className="btn-row">
           <Link className="btn btn-crema" to="/#menu">Ver el menú</Link>
-          <Link className="btn btn-linea" to="/#ubicaciones">Cómo llegar</Link>
+          <Link className="btn btn-linea" to="/#contacto">Cómo llegar</Link>
         </div>
+        <SocialLinks className="hero-social" />
       </div>
       <StatusStrip />
     </section>

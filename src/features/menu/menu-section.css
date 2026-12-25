@@ -1,3 +1,0 @@
-.menu-section { padding-bottom: var(--seccion); }
-.menu-sheet { position: relative; background: var(--blanco); margin-top: -28px; width: calc(100% - 24px); padding: 44px 12px clamp(48px, 7vw, 96px); }
-@media (min-width: 900px) { .menu-sheet { margin-top: -96px; width: calc(100% - 2 * var(--gutter)); padding: 72px clamp(24px, 4vw, 64px) 104px; } }

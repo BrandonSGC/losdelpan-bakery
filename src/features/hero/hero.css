@@ -7,6 +7,10 @@
 .hero-text p { font-size: var(--t-lg); line-height: 1.5; max-width: 36ch; text-wrap: balance; }
 .hero-text .hero-signature { max-width: none; font-size: clamp(1.125rem, 1rem + .6vw, 1.5rem); line-height: 1.7; }
 .hero-text .btn-row { justify-content: center; margin-top: 8px; }
+.hero-social { display: flex; justify-content: center; gap: 4px; }
+.hero-social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; transition: background-color .2s, color .2s; }
+.hero-social svg { width: 22px; height: 22px; }
+.hero-social a:hover { background: var(--crema); color: var(--cafe); }
 @keyframes asentar { from { scale: 1.06; } }
 
 .hero .status-list { padding-block: 0 18px; }

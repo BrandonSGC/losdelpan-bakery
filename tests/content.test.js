@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { arrange } from '../src/features/gallery/layout.js'
-import { mixByKind, priceSections } from '../src/features/menu/menu.js'
+import { mixByKind, menuSections } from '../src/features/menu/menu.js'
 
 const site = JSON.parse(readFileSync(new URL('../content/site.json', import.meta.url), 'utf8'))
 
@@ -36,12 +36,13 @@ test('las diez primeras fotos forman el mosaico de la portada', () => {
   ])
 })
 
-test('la lista de precios separa dulce y salado solo cuando todo está clasificado', () => {
+test('el menú separa dulce y salado solo cuando todo está clasificado', () => {
   const p = (kind, price = 800) => ({ visible: true, categoryId: 'a', kind, price })
-  const sections = (items) => priceSections([{ id: 'a', name: 'A' }, { id: 'vacia', name: 'V' }], items)
+  const sections = (items) => menuSections([{ id: 'a', name: 'A' }, { id: 'vacia', name: 'V' }], items)
   assert.deepEqual(sections([p('salado'), p('dulce')])[0].columns.map((c) => c.title), ['Dulce', 'Salado'])
   assert.equal(sections([p('salado'), p('dulce'), p('')])[0].columns.length, 1)
-  assert.equal(sections([p('dulce', null)]).length, 0)
+  assert.equal(sections([{ ...p('dulce'), visible: false }]).length, 0)
+  assert.equal(sections([{ ...p('dulce'), image: 'a.webp' }, p('dulce')])[0].photos.length, 1)
 })
 
 test('la vitrina alterna tipos y no pierde productos', () => {
@@ -53,6 +54,6 @@ test('el contenido publicado está completo: ids únicos, categorías y fotos qu
   for (const list of [site.products, site.gallery, site.categories]) assert.equal(new Set(list.map((x) => x.id)).size, list.length)
   const categories = new Set(site.categories.map((c) => c.id))
   assert.ok(site.products.every((p) => categories.has(p.categoryId)))
-  const photos = [site.hero.photo.src, site.story.photo.src, ...site.products.map((p) => p.image), ...site.gallery.map((g) => g.src)].filter(Boolean)
+  const photos = [site.hero.photo.src, ...site.products.map((p) => p.image), ...site.gallery.map((g) => g.src)].filter(Boolean)
   for (const src of photos) assert.ok(existsSync(new URL(`../public${src}`, import.meta.url)), src)
 })

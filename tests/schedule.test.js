@@ -42,6 +42,7 @@ test('agrupa días iguales', () => {
 
 test('precio y WhatsApp', () => {
   assert.equal(formatPrice(5500), '₡5 500')
-  assert.equal(whatsappUrl('8888-0000'), 'https://wa.me/50688880000')
+  assert.equal(whatsappUrl('8888-0000'), 'https://api.whatsapp.com/send?phone=50688880000')
+  assert.equal(whatsappUrl('https://api.whatsapp.com/send?phone=50664447676', 'Hola 1'), 'https://api.whatsapp.com/send?phone=50664447676&text=Hola%201')
   assert.equal(whatsappUrl(''), '')
 })

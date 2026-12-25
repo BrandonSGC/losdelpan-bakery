@@ -11,18 +11,15 @@
     }
   },
   "story": {
-    "heading": "Mi mamá",
-    "text": "Detrás de cada receta, de cada relleno, de cada detalle y de esa forma tan cálida de recibir a quienes nos visitan, está su corazón.\n\nHoy tenemos el privilegio de continuar ese legado.",
-    "closing": "Hecho con tradición familiar",
-    "photo": {
-      "src": "/images/salon.webp",
-      "alt": "Dos clientas de espaldas en el salón, junto a una ventana y lámparas tejidas"
-    }
+    "heading": "Nuestra historia",
+    "text": "Detrás de cada receta, de cada relleno, de cada detalle y de esa forma tan cálida de recibir a quienes nos visitan, está su corazón.",
+    "closing": "Hecho con tradición familiar"
   },
   "social": {
     "instagram": "https://www.instagram.com/losdelpancr/",
     "facebook": "https://www.facebook.com/losdelpancr/",
-    "tiktok": ""
+    "tiktok": "https://www.tiktok.com/@losdelpancr",
+    "whatsapp": "50664447676"
   },
   "orders": {
     "note": "Los pedidos deben realizarse con tres días de anticipación. En casos de un lapso menor, debe consultarse la disponibilidad."
@@ -207,7 +204,7 @@
           "reason": "fin de año"
         }
       ],
-      "whatsapp": "8634 9607"
+      "phone": "8634 9607"
     },
     {
       "id": "escazu",
@@ -254,7 +251,7 @@
           "reason": "fin de año"
         }
       ],
-      "whatsapp": "6444 7676"
+      "phone": "6444 7676"
     }
   ],
   "reviews": []

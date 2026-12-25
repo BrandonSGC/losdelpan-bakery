@@ -13,14 +13,13 @@ export function AdminHome() {
   useEffect(() => { repository.listInbox().then((list) => setInbox(list.length), () => {}) }, [])
 
   const samples = [content.hero.photo.src, ...content.products.map((p) => p.image), ...content.gallery.map((g) => g.src)].filter(isSamplePhoto).length
-  const missing = content.locations.filter((l) => !l.whatsapp).map((l) => l.name)
 
   const rows = [
     ['menu', 'Menú', `${content.products.filter((p) => p.visible).length} productos visibles, ${content.products.filter((p) => p.price == null).length} sin precio`],
     ['galeria', 'Galería', `${content.gallery.filter((g) => g.type === 'photo').length} fotos`],
-    ['horarios', 'Sedes y horarios', content.locations.map((l) => `${l.name}: ${getStatus(l, now).title.toLowerCase()}`).join('. ') + (missing.length ? `. Falta el WhatsApp de ${missing.join(' y ')}` : '')],
+    ['horarios', 'Sedes y horarios', content.locations.map((l) => `${l.name}: ${getStatus(l, now).title.toLowerCase()}`).join('. ')],
     ['opiniones', 'Opiniones', `${content.reviews.length} publicadas, ${inbox} por revisar`],
-    ['textos', 'Textos y portada', `${content.hero.title}`],
+    ['textos', 'Textos y portada', content.social.whatsapp ? content.hero.title : 'Falta el WhatsApp'],
   ]
   return (
     <>

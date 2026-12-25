@@ -1,6 +1,7 @@
 import { Icon } from '../../components/Icon.jsx'
+import { PhoneLink } from '../../components/PhoneLink.jsx'
 import { SectionTitle } from '../../components/SectionTitle.jsx'
-import { mapsUrl, wazeUrl, whatsappUrl } from '../../content/links.js'
+import { mapsUrl, wazeUrl } from '../../content/links.js'
 import { formatHours, formatRange, getStatus, groupHours, upcomingExceptions } from '../../content/schedule.js'
 import { useContent } from '../../state/content-context.js'
 import { useNow } from '../../state/useNow.js'
@@ -11,9 +12,9 @@ export function Locations() {
   const { locations } = useContent().content
   const now = useNow()
   return (
-    <section className="section" id="ubicaciones">
+    <section className="section section-line" id="contacto">
       <div className="wrap">
-        <SectionTitle title="Nuestras ubicaciones" />
+        <SectionTitle title="Contacto" />
         <div className="places">
           {locations.map((l) => {
             const status = getStatus(l, now)
@@ -23,7 +24,7 @@ export function Locations() {
                 <BlockMap location={l} />
                 <div className="place-info">
                   <h3><Icon name="pin" />{l.name}</h3>
-                  <p>{l.address}</p>
+                  <p>{l.address}{l.phone && <><br />Teléfono: <PhoneLink number={l.phone} /></>}</p>
                   <p className={`place-status ${status.open ? 'is-open' : ''}`}>{status.title}. {status.detail}</p>
                   <dl className="hours">
                     {groupHours(l.hours).map((g) => <div key={g.days}><dt>{g.days}</dt><dd>{g.text}</dd></div>)}
@@ -36,7 +37,6 @@ export function Locations() {
                   <div className="btn-row">
                     <a className="btn btn-cafe" href={mapsUrl(l)} target="_blank" rel="noreferrer">Google Maps</a>
                     <a className="btn btn-linea" href={wazeUrl(l)} target="_blank" rel="noreferrer">Waze</a>
-                    {whatsappUrl(l.whatsapp) && <a className="btn btn-linea" href={whatsappUrl(l.whatsapp)} target="_blank" rel="noreferrer"><Icon name="whatsapp" />{l.whatsapp}</a>}
                   </div>
                 </div>
               </article>

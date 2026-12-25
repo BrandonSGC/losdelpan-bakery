@@ -28,7 +28,7 @@ npm run publicar -- ~/Downloads/losdelpan-contenido.json
 
 ## Opiniones
 
-Sin servidor, una opinión no puede llegar sola. El formulario arma el mensaje y lo manda por WhatsApp de la sede elegida (el número está en *Sedes y horarios*) o por Instagram. Después se agrega en Admin > Opiniones.
+Sin servidor, una opinión no puede llegar sola. El formulario arma el mensaje y lo manda por WhatsApp o por Instagram. Después se agrega en Admin > Opiniones.
 
 ## Estructura
 
@@ -52,11 +52,17 @@ src/
 
 Para agregar una sección: carpeta en `features/`, una línea en `pages/HomePage.jsx`, sus datos en `content/model.js` y, si se edita, una línea en `admin/AdminApp.jsx`.
 
+## Páginas
+
+La portada es una sola página: historia, menú, galería, contacto (las sedes) y opiniones. El encabezado se desliza hasta cada sección. Solo `/menu` tiene página propia, y se llega con el botón "Ver el menú completo". Las opciones del encabezado están en `layout/Header.jsx`.
+
+Los botones de WhatsApp usan un solo número, el de Admin > *Textos y portada*. El teléfono de cada sede abre WhatsApp con su propio número; se cambia en *Sedes y horarios*.
+
 ## Menú y galería
 
-- **Lista de precios:** cada sección de `categories` es una pestaña. Solo muestra productos con precio, en colones.
-- **Vitrina de fotos:** productos con foto y "Mostrar en la vitrina". Se filtra por tipo (Pan, Dulce, Salado, Café) y va por páginas.
-- **Galería:** el orden y el tamaño se eligen en el admin; `features/gallery/layout.js` acomoda las piezas sin dejar huecos.
+- **Portada:** productos con foto y "Mostrar en las fotos de la portada". Se filtra por tipo (Pan, Dulce, Salado, Café) y va por páginas.
+- **Página del menú:** cada sección de `categories` es una pestaña, con sus fotos a un lado y sus precios al otro. Un producto sin precio dice "Consultar".
+- **Galería:** muestra 10 piezas (6 en celular) y se abre completa ahí mismo. El orden y el tamaño se eligen en el admin; `features/gallery/layout.js` acomoda las piezas sin dejar huecos.
 
 ## Marca
 
@@ -65,11 +71,9 @@ Para agregar una sección: carpeta en `features/`, una línea en `pages/HomePage
 
 ## Por confirmar con los dueños
 
-- [ ] Horario: 6 a. m. a 9 p. m. todos los días sale de una publicación anterior, y se aplicó a las dos sedes.
 - [ ] Precios: transcritos de los dos menús impresos. Hogaza, pan de semillas, pan de molde, pan rústico y café con leche no aparecen ahí, así que no tienen precio.
-- [ ] Que 8634 9607 (Puriscal) y 6444 7676 (Escazú) reciban WhatsApp: el menú impreso solo dice "Contacto".
-- [ ] Enlace de TikTok.
-- [ ] Texto de "Mi mamá", tomado de la publicación del Día de la Madre.
+- [ ] Que el 8634 9607 (Puriscal) reciba WhatsApp: al tocarlo en el sitio se abre ese chat. Por ahora los botones llegan al 6444 7676.
+- [ ] Texto de "Nuestra historia". La frase viene de la publicación del Día de la Madre.
 - [ ] Reemplazar las fotos de muestra. El admin las señala; los créditos están en [docs/fotos-de-muestra.md](docs/fotos-de-muestra.md).
 
 ## Desplegar

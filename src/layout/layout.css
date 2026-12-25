@@ -15,33 +15,46 @@
 .nav-panel[open] { animation: aparecer .25s var(--salida); }
 .nav-panel-links { display: grid; padding-top: 24px; }
 .nav-panel-links a { font: 400 2.25rem/1.15 var(--serif); text-decoration: none; padding-block: 14px; }
-.nav-panel-links a.active { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
 @keyframes aparecer { from { opacity: 0; } }
 
 .footer { background: var(--cafe); color: var(--crema); padding-block: clamp(48px, 7vw, 96px); }
 .footer-grid { display: grid; gap: 40px; }
 .footer-logo { width: min(300px, 78vw); height: auto; }
 .footer-brand { display: grid; gap: 18px; }
-.footer-nav { display: grid; justify-items: start; }
-.footer-nav a { padding-block: 8px; text-underline-offset: 4px; text-decoration-color: transparent; }
-.footer-nav a:hover { text-decoration-color: currentColor; }
+.footer-contact { display: grid; gap: 28px; align-content: start; }
+.footer h2 { color: inherit; }
+.footer-reach { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
 .footer-places { display: grid; gap: 24px; }
 .footer-places h3 { font: 400 var(--t-h3)/1.2 var(--serif); margin-bottom: 4px; }
 .footer-social { display: flex; gap: 10px; }
 .footer-social a { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: color-mix(in srgb, var(--crema) 14%, transparent); transition: background-color .2s, color .2s; }
 .footer-social a:hover { background: var(--crema); color: var(--cafe); }
 
-.draft-pill { position: fixed; z-index: 30; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); translate: -50% 0; width: max-content; max-width: calc(100vw - 32px); background: var(--cafe-hondo); color: var(--crema); padding: 12px 20px; border-radius: 99px; font-size: var(--t-xs); text-decoration: none; }
+.to-top { position: fixed; z-index: 15; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 50px; height: 50px; display: grid; place-items: center; border-radius: 50%; background: var(--blanco); color: var(--terracota); box-shadow: 0 0 0 1px var(--linea), 0 6px 20px rgb(63 39 25 / .18); opacity: 0; visibility: hidden; translate: 0 10px; transition: opacity .25s, translate .25s, visibility .25s, background-color .2s, color .2s; }
+.to-top.is-shown { opacity: 1; visibility: visible; translate: 0; }
+.to-top:hover { background: var(--terracota); color: var(--blanco); }
+@media (min-width: 900px) { .to-top { right: 28px; bottom: 28px; } }
 
+.draft-pill { position: fixed; z-index: 30; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); translate: -50% 0; width: max-content; max-width: calc(100vw - 164px); background: var(--cafe-hondo); color: var(--crema); padding: 12px 20px; border-radius: 99px; font-size: var(--t-xs); text-decoration: none; }
+
+@media (max-width: 899px) {
+  /* El espacio de abajo deja libre el botón de volver arriba. */
+  .footer { text-align: center; padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+  .footer-brand { justify-items: center; }
+  .footer-reach { justify-content: center; }
+}
 @media (min-width: 640px) {
   .footer-places { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 900px) {
   .header-logo svg { height: 42px; }
   .header-toggle { display: none; }
-  .header-nav { display: flex; gap: 4px; margin-right: -14px; }
-  .header-nav a { padding: 12px 14px; text-decoration: none; border-radius: 12px; white-space: nowrap; }
+  .header-nav { display: flex; margin-right: -10px; }
+  .header-nav a { padding: 12px 10px; text-decoration: none; border-radius: 12px; white-space: nowrap; }
   .header-nav a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 7px; }
-  .header-nav a.active { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
-  .footer-grid { grid-template-columns: 1.1fr .6fr 1.5fr; gap: 48px 64px; }
+  .footer-grid { grid-template-columns: 1fr 1.6fr; gap: 48px 80px; }
+}
+@media (min-width: 1080px) {
+  .header-nav { gap: 4px; margin-right: -14px; }
+  .header-nav a { padding-inline: 14px; }
 }
